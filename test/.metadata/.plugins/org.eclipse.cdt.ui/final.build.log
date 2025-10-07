@@ -1,0 +1,9 @@
+09:45:13 **** Build of configuration Nios II for project final ****
+make all 
+Info: Building ../final_bsp/
+make --no-print-directory -C ../final_bsp/
+[BSP build complete]
+[final build complete]
+
+09:45:13 Build Finished (took 263ms)
+

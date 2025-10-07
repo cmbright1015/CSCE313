@@ -1,0 +1,9 @@
+09:43:49 **** Incremental Build of configuration Nios II for project test3 ****
+make all 
+Info: Building ../test3_bsp/
+make --no-print-directory -C ../test3_bsp/
+[BSP build complete]
+[test3 build complete]
+
+09:43:49 Build Finished (took 264ms)
+

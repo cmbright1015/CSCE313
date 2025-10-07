@@ -1,0 +1,7 @@
+08:58:54 **** Build of configuration Nios II for project project3test ****
+make all 
+Makefile:449: ../project3test_bsp//mem_init.mk: No such file or directory
+make: *** No rule to make target '../project3test_bsp//mem_init.mk'.  Stop.
+
+08:58:55 Build Finished (took 111ms)
+
