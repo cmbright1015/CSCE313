@@ -1,0 +1,10 @@
+db/
+incremental_db/
+output_files/
+.metadata/
+.qsys_edit/
+RemoteSystemsTempFiles/
+*.o
+*.bak
+*.zip
+.DS_Store
